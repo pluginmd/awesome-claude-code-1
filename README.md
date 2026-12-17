@@ -91,6 +91,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Lets Claude inspect a running Chrome page and record performance traces.
 - [Context7](https://github.com/upstash/context7) - Retrieves library documentation and code examples for the versions used in a project.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Connects Claude to repository files, issues and pull requests on GitHub.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Queries multilingual clinical guides, a medical knowledge graph and clinical health calculators over an unauthenticated remote MCP endpoint.
 - [Lazyform](https://lazyform.dev/docs/mcp) - Lets Claude Code create a contact form, connect it to a site and read submitted responses.
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Exposes configured database queries as tools that Claude can call.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Lets Claude inspect page structure and interact with a browser during UI testing.
